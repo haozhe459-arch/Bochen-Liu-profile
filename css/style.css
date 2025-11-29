@@ -1,0 +1,312 @@
+/* ========== Reset & base ========== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f5f6fb;
+  color: #111827;
+  line-height: 1.6;
+  
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ========== Layout ========== */
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ========== Banner ========== */
+
+.banner {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.80), rgba(15, 23, 42, 0.50)),
+    url("../images/consult.jpg"); /* 你给的会议桌图片 */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 70vh;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+.banner-content {
+  max-width: 540px;
+  padding: 80px 0;
+}
+
+.banner-tagline {
+  display: inline-block;
+  padding: 4px 10px;
+  margin-bottom: 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background-color: rgba(129, 140, 248, 0.2);
+  border: 1px solid rgba(129, 140, 248, 0.5);
+}
+
+.banner h1 {
+  font-size: 44px;
+  margin: 0 0 14px;
+}
+
+.banner p {
+  font-size: 18px;
+  margin: 0 0 24px;
+}
+
+.banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+/* ========== Buttons ========== */
+.btn-primary {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+  transform: translateY(-1px);
+}
+
+.btn-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+}
+
+/* ========== Sections ========== */
+.section {
+  padding: 72px 0;
+}
+
+.section-muted {
+  background-color: #edf1f9;
+}
+
+.section-header {
+  max-width: 620px;
+  margin: 0 auto 28px;
+  text-align: left;
+}
+
+.section-header.small {
+  max-width: 520px;
+}
+
+.section-header h2 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.section-header p {
+  margin: 0;
+  color: #4b5563;
+  font-size: 15px;
+}
+
+/* Section boxes */
+.section-box {
+  border-radius: 18px;
+  padding: 28px 26px;
+  margin: 0 auto;
+}
+
+.section-white {
+  background-color: #ffffff;
+  box-shadow: 0 14px 35px rgba(15, 23, 42, 0.08);
+}
+
+.section-grey {
+  background-color: #f9fafb;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+}
+
+.section-accent {
+  background-color: #e5edff;
+}
+
+.section-accent-box {
+  background: linear-gradient(145deg, #e5edff, #ffffff);
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(79, 70, 229, 0.2);
+}
+
+/* ========== Typography ========== */
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+/* ========== Founder block ========== */
+.founder-block {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* ========== Cards (services) ========== */
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.card {
+  flex: 1 1 calc(33.333% - 14px);
+  min-width: 240px;
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 20px 18px 22px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.07);
+  border-top: 3px solid #2563eb;
+}
+
+.card img {
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin: 6px 0 10px;
+  font-size: 17px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* ========== Signup form ========== */
+
+.signup-form {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.signup-form input[type="email"] {
+  flex: 1 1 260px;
+  padding: 11px 14px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+/* ========== Typeform section ========== */
+
+.typeform-widget {
+  background-color: #f9fafb;
+  border-radius: 12px;
+}
+
+.typeform-credit {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 8px;
+  text-align: right;
+}
+
+.typeform-credit a {
+  color: inherit;
+}
+
+/* ========== Footer ========== */
+
+.footer {
+  background-color: #0b1220;
+  color: #9ca3af;
+  padding: 18px 0;
+  font-size: 13px;
+}
+
+/* ========== Responsive ========== */
+
+@media (max-width: 768px) {
+  .banner {
+    text-align: left;
+  }
+
+  .banner-content {
+    padding: 56px 0 72px;
+  }
+
+  .banner h1 {
+    font-size: 32px;
+  }
+
+  .section {
+    padding: 56px 0;
+  }
+
+  .section-header,
+  .section-header.small {
+    text-align: left;
+  }
+
+  .founder-block {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .card {
+    flex: 1 1 100%;
+  }
+
+  .signup-form {
+    flex-direction: column;
+  }
+
+  .signup-form input[type="email"],
+  .signup-form .btn-primary {
+    width: 100%;
+  }
+}
+
+
+
